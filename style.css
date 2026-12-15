@@ -1,0 +1,11 @@
+:root{color-scheme:dark;--bg:#081323;--panel:#11243a;--line:#2a4664;--cyan:#55def5;--text:#f3f7fc;--muted:#a8bbcf}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0,#173a58 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.5 system-ui,Arial,sans-serif}
+header,main,footer{max-width:1100px;margin:auto;padding-left:20px;padding-right:20px}header{padding-top:38px;padding-bottom:16px}.eyebrow{color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:.12em}h1{font-size:clamp(2.2rem,7vw,4rem);line-height:1.03;margin:10px 0}header p,.card p,.muted{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:18px;padding-top:10px;padding-bottom:24px}.card{background:linear-gradient(145deg,#142b44,#0e1d30);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 18px 50px #0003}
+h2{margin-top:0}label{display:block;font-weight:650;margin:14px 0 6px}input{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid var(--line);border-radius:9px;background:#081727;color:var(--text);font:inherit}
+button{border:0;border-radius:10px;padding:12px 16px;background:var(--cyan);color:#03131d;font:inherit;font-weight:800;cursor:pointer;margin:10px 6px 8px 0}button:disabled{opacity:.45;cursor:not-allowed}.secondary{background:#29415d;color:var(--text)}.danger{background:#8b3543;color:white}
+.hidden{display:none!important}.copyline{display:flex;gap:8px;align-items:center}.copyline input{flex:1;min-width:0}.pin{font-size:2rem;letter-spacing:.22em;font-weight:900;color:var(--cyan)}.hint,.muted{font-size:.9rem;color:var(--muted)}.notice{background:#0a2a3a;border-left:4px solid var(--cyan);padding:12px;border-radius:8px;margin:14px 0}
+.status{min-height:28px;color:var(--cyan);margin-top:10px}video{display:block;width:100%;min-height:180px;max-height:360px;object-fit:contain;background:#02070d;border-radius:10px;margin-top:12px}
+.person{border:1px solid var(--line);padding:12px;border-radius:10px;margin:10px 0}.person h4{margin:0 0 6px}.person video{min-height:140px}
+footer{padding-top:10px;padding-bottom:30px;color:#8da3ba;font-size:.85rem}
+@media(max-width:520px){.copyline{display:block}.copyline button{width:100%}}

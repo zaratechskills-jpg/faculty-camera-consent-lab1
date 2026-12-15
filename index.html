@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#081323"><title>Faculty Camera Consent Lab</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="eyebrow">CYBER SECURITY FDP · CONSENT-BASED DEMO</div><h1>Faculty Camera<br>Consent Lab</h1>
+<p>Camera sharing starts only when a faculty member chooses to share and grants browser permission.</p></header>
+<main class="cards">
+<section class="card"><h2>Trainer dashboard</h2><p>Create a private session. Share the participant link and the PIN separately with faculty.</p>
+<label>Your display name<input id="trainerName" value="FDP Trainer" maxlength="40"></label>
+<button id="createBtn">Create trainer session</button>
+<div id="trainerInfo" class="hidden">
+<p><b>Participant link</b></p><div class="copyline"><input id="shareLink" readonly><button class="secondary" id="copyLink">Copy link</button></div>
+<p><b>Session PIN</b></p><div class="pin" id="pin"></div>
+<p class="hint">Send the link and PIN to invited faculty. Keep the PIN private.</p>
+<div id="participants"><h3>Connected faculty</h3><p class="muted">No one has joined yet.</p></div>
+<button id="endBtn" class="danger">End session</button>
+</div></section>
+<section class="card"><h2>Faculty participant</h2><p>Open the participant link shared by the trainer. Enter your name and PIN, then choose whether to share your camera.</p>
+<label>Your name<input id="facultyName" placeholder="Enter your name" maxlength="40"></label>
+<label>Session PIN<input id="facultyPin" inputmode="numeric" maxlength="6" placeholder="6-digit PIN"></label>
+<button id="joinBtn">Join session</button>
+<div id="facultyStatus" class="status" aria-live="polite">Not connected.</div>
+<div id="shareControls" class="hidden">
+<div class="notice"><b>Your choice:</b> Your camera will not start until you press “Share camera” and allow access in your browser. The live video will be visible to the trainer.</div>
+<button id="shareBtn">Share camera with trainer</button>
+<button id="stopShareBtn" class="secondary" disabled>Stop sharing camera</button>
+<video id="selfPreview" autoplay playsinline muted></video>
+</div></section>
+</main>
+<footer>Educational demo · No recording or storage is implemented · Video is peer-to-peer when connectivity permits.</footer>
+<script src="/socket.io/socket.io.js"></script><script src="/app.js"></script>
+</body></html>
